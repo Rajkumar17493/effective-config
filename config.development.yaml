@@ -1,0 +1,3 @@
+port: 8117
+workers: 1
+log_level: warning
